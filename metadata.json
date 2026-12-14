@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Atelier",
+  "description": "Luxury beauty parlour and botanical spa customer website with service catalog, offers, gallery, and 7-step appointment booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
