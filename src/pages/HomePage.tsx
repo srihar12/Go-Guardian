@@ -11,7 +11,7 @@ import { MediaImage } from '../components/MediaImage';
 import { OfferCard } from '../components/OfferCard';
 import { TestimonialCarousel } from '../components/TestimonialCarousel';
 
-const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'http://localhost:5000';
+const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'https://parlour-backend-a2c7.onrender.com';
 
 function toSlug(value: string): string {
   return value

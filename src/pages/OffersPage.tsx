@@ -6,7 +6,7 @@ import { OfferCard } from '../components/OfferCard';
 
 type OfferFilter = 'All' | 'Seasonal Offer' | 'Combo Package' | 'Special Discount';
 
-const API_BASE_URL = 'http://localhost:5000/api/content';
+const API_BASE_URL = 'https://parlour-backend-a2c7.onrender.com/api/content';
 
 function normalizeOfferType(rawType?: string): SalonOffer['offerType'] {
   const val = (rawType || '').trim().toLowerCase();
@@ -26,7 +26,7 @@ function resolveImageSrc(rawSrc?: string): string {
   ) {
     return trimmed;
   }
-  return `http://localhost:5000/${trimmed.replace(/^\/+/, '')}`;
+  return `https://parlour-backend-a2c7.onrender.com/${trimmed.replace(/^\/+/, '')}`;
 }
 
 function formatValidUntil(rawDate?: string): string {

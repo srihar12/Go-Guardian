@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { formatINR } from '../utils/helpers';
 
-const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'http://localhost:5000';
+const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'https://parlour-backend-a2c7.onrender.com';
 
 export function MyAppointmentsPage() {
   const [lookupInput, setLookupInput] = useState(() => {

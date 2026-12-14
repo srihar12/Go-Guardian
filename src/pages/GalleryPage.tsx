@@ -15,7 +15,7 @@ const GALLERY_FILTERS: GalleryCategory[] = [
   'Beauty Treatments',
 ];
 
-const API_BASE_URL = 'http://localhost:5000/api/content';
+const API_BASE_URL = 'https://parlour-backend-a2c7.onrender.com/api/content';
 
 function normalizeCategory(rawCategory?: string): GalleryItem['category'] {
   const val = (rawCategory || '').trim().toLowerCase();
@@ -37,7 +37,7 @@ function resolveImageSrc(rawSrc?: string): string {
   ) {
     return trimmed;
   }
-  return `http://localhost:5000/${trimmed.replace(/^\/+/, '')}`;
+  return `https://parlour-backend-a2c7.onrender.com/${trimmed.replace(/^\/+/, '')}`;
 }
 
 export function GalleryPage() {

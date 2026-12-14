@@ -7,7 +7,7 @@ import { useBooking } from '../context/BookingContext';
 import { MediaImage } from '../components/MediaImage';
 import { ServiceCard } from '../components/ServiceCard';
 
-const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'http://localhost:5000';
+const API_BASE_URL = (import.meta as any).env?.VITE_API_URL || 'https://parlour-backend-a2c7.onrender.com';
 
 function toSlug(value: string): string {
   return value
